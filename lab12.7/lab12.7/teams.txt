@@ -1,0 +1,6 @@
+TeamA 10
+TeamB 8
+TeamC 15
+TeamD 6
+TeamE 12
+TeamF 9
